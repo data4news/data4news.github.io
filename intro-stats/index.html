@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro Stats</title>
+</head>
+<body>
+<main>
+    <!-- Styles live inside the section so they survive the homepage loader,
+         which imports only the section's content. -->
+    <section class="card intro-stats">
+        <style>
+            .intro-stats .slides-container {
+                position: relative;
+                padding-bottom: 56.25%; /* 16:9 */
+                height: 0;
+                overflow: hidden;
+                margin: 0 auto 16px;
+            }
+            .intro-stats .slides-container iframe {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                border: 1px solid #ddd;
+            }
+        </style>
+
+        <h1>Intro Stats</h1>
+
+        <div class="slides-container">
+            <iframe src="https://slides.com/dhrumilmehta/copy-of-copy-of-intro-stats/embed"
+                    title="Intro Stats slides"
+                    allowfullscreen></iframe>
+        </div>
+
+        <p>
+            <a href="https://slides.com/dhrumilmehta/copy-of-copy-of-intro-stats/" target="_blank" rel="noopener noreferrer">Open the slides on slides.com</a>
+        </p>
+    </section>
+</main>
+</body>
+</html>
