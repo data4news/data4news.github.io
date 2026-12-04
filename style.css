@@ -19,7 +19,7 @@ body {
     color: #333333;
     line-height: 1.6;
     padding-top: var(--header-height); /* Dynamic padding based on header height */
-    padding-bottom: 90px; /* Space for footer */
+    padding-bottom: 60px; /* Space for footer */
 }
 
 /* Header Styles */
@@ -113,12 +113,13 @@ nav ul li a:hover {
 /* Footer Styles */
 footer {
     text-align: center;
-    padding: 12px 0;
+    padding: 20px 0;
     background-color: #f8f8f8;
     border-top: 1px solid #e7e7e7;
     position: fixed;
     width: 100%;
     bottom: 0;
+    height: 60px;
 }
 
 footer p {
